@@ -12,6 +12,11 @@ The following page will outline the main Oracle Cloud Infrastructure (OCI) conce
 * Off-box Network Virtualization
 
 ## OCI Concepts and Terms
+* Identity and Access Management
+* Networking
+* Compute
+* Storage
+* Database Cloud Service
 
 
 
