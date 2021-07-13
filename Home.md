@@ -14,7 +14,7 @@ The following page will outline the main Oracle Cloud Infrastructure (OCI) conce
 ## OCI Concepts and Terms
 * Identity and Access Management
 * Networking
-* * Virtual Cloud Networks
+  * Virtual Cloud Networks
 * * Load Balancers
 * * Domain Service Name
 * * Dynamic Routing Gateway and FastConnect
